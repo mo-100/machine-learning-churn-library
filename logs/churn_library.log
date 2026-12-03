@@ -1,0 +1,10 @@
+2026-12-03 16:52:58 - INFO - testing import_data
+2026-12-03 16:52:58 - INFO - SUCCESS - File found, df.shape=(10127, 22)
+2026-12-03 16:52:58 - INFO - testing perform_eda
+2026-12-03 16:52:59 - INFO - SUCCESS - EDA written successfully
+2026-12-03 16:52:59 - INFO - testing encoder_helper
+2026-12-03 16:52:59 - INFO - SUCCESS - Encoder works
+2026-12-03 16:52:59 - INFO - testing perform_feature_engineering
+2026-12-03 16:52:59 - INFO - SUCCESS - Feature engineering works
+2026-12-03 16:52:59 - INFO - testing train_models
+2026-12-03 16:53:04 - INFO - SUCCESS - model training works
