@@ -1,10 +1,24 @@
-2026-12-03 16:52:58 - INFO - testing import_data
-2026-12-03 16:52:58 - INFO - SUCCESS - File found, df.shape=(10127, 22)
-2026-12-03 16:52:58 - INFO - testing perform_eda
-2026-12-03 16:52:59 - INFO - SUCCESS - EDA written successfully
-2026-12-03 16:52:59 - INFO - testing encoder_helper
-2026-12-03 16:52:59 - INFO - SUCCESS - Encoder works
-2026-12-03 16:52:59 - INFO - testing perform_feature_engineering
-2026-12-03 16:52:59 - INFO - SUCCESS - Feature engineering works
-2026-12-03 16:52:59 - INFO - testing train_models
-2026-12-03 16:53:04 - INFO - SUCCESS - model training works
+2026-12-04 16:17:18 - INFO - testing import_data
+2026-12-04 16:17:18 - INFO - SUCCESS - File found, df.shape=(10127, 22)
+2026-12-04 16:17:18 - INFO - testing perform_eda
+2026-12-04 16:17:19 - INFO - SUCCESS - EDA written successfully
+2026-12-04 16:17:19 - INFO - testing encoder_helper
+2026-12-04 16:17:19 - ERROR - encoder_helper failed, Exception: Gender_Churn not numeric
+2026-12-04 16:22:36 - INFO - testing encoder_helper
+2026-12-04 16:22:36 - INFO - SUCCESS - Encoder works
+2026-12-04 16:22:36 - INFO - testing perform_feature_engineering
+2026-12-04 16:22:36 - INFO - SUCCESS - Feature engineering works
+2026-12-04 16:26:32 - INFO - testing import_data
+2026-12-04 16:26:32 - INFO - SUCCESS - File found, df.shape=(10127, 22)
+2026-12-04 16:26:32 - INFO - testing perform_eda
+2026-12-04 16:26:33 - INFO - SUCCESS - EDA written successfully
+2026-12-04 16:26:33 - INFO - testing encoder_helper
+2026-12-04 16:26:33 - INFO - SUCCESS - Encoder works
+2026-12-04 16:26:33 - INFO - testing perform_feature_engineering
+2026-12-04 16:26:33 - INFO - SUCCESS - Feature engineering works
+2026-12-04 16:26:33 - INFO - testing train_models
+2026-12-04 16:26:40 - INFO - SUCCESS - model training works
+2026-12-04 16:26:40 - INFO - testing classification_report_image
+2026-12-04 16:26:40 - INFO - SUCCESS - classification report images written
+2026-12-04 16:26:40 - INFO - testing feature_importance_plot
+2026-12-04 16:26:41 - INFO - SUCCESS - feature importance plot written

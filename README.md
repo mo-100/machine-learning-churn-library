@@ -12,6 +12,14 @@
 
 ---
 
+## Installation
+
+Run the following command
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Files and Data Description
 
 ### Main Files
@@ -109,6 +117,12 @@ expected outputs:
 
 - Logs:
   - `logs/churn_library.log`
+
+---
+
+## Repository Platform
+
+[GitHub repo](https://github.com/mo-100/machine-learning-churn-library)
 
 ---
 

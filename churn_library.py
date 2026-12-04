@@ -104,6 +104,7 @@ def encoder_helper(df, category_lst, y_col, response):
     input:
             df: pandas dataframe
             category_lst: list of categorical columns
+            y_col: original target column, such as Attrition_Flag
             response: response column name
     output:
             df: updated dataframe
@@ -113,7 +114,7 @@ def encoder_helper(df, category_lst, y_col, response):
     df[response] = df[y_col].apply(lambda val: 0 if val == "Existing Customer" else 1)
 
     for c in category_lst:
-        df[f"{c}_{response}"] = df[c].map(df.groupby(c, observed=False)[response].mean())
+        df[f"{c}_{response}"] = df.groupby(c, observed=False)[response].transform("mean")
 
     return df
 
@@ -146,7 +147,11 @@ def classification_report_image(
     Save classification reports as images.
 
     input:
-            predictions and label
+            y_train: training set responses
+            y_test: testing set responses
+            y_train_preds: training set predictions
+            y_test_preds: testing set predictions
+            model_name: the name of the model such as "Random Forest"
     output:
             None
     """
