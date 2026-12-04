@@ -186,7 +186,9 @@ def feature_importance_plot(model, x_test, output_pth):
     Save feature importance plot.
 
     input:
-            model, x_test, output path
+            model: the model to draw plots on
+            x_test: test data
+            output_pth: output path for the plot
     output:
             None
     """
@@ -213,7 +215,10 @@ def train_models(x_train, x_test, y_train, y_test):
     Train models and save ROC curves and models.
 
     input:
-            train/test data
+            x_train: training set inputs
+            x_test: testing set inputs
+            y_train: training set responses
+            y_test: testing set responses
     output:
             None
     """
